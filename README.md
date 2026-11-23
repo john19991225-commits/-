@@ -1,3 +1,5 @@
+![Smart Warehouse AI Agent — 智慧倉儲代理決策提案分析資訊圖](assets/smart_warehouse_proposal_infographic.jpg)
+
 # 智慧倉儲單據辨識與庫存異常決策代理人
 
 ## Smart Warehouse AI Agent: Document Understanding and Inventory Anomaly Decision Agent
