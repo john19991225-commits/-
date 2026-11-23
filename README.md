@@ -553,6 +553,8 @@ Task Completion = Cases meeting all completion criteria / All assigned cases
 | Deliverable | File / Status |
 |---|---|
 | Proposal Document | [proposal.md](proposal.md) |
+| 500-word Abstract PDF | [docs/submissions/smart_warehouse_ai_agent_abstract_500words.pdf](docs/submissions/smart_warehouse_ai_agent_abstract_500words.pdf) |
+| 智慧倉儲代理決策 PDF | [docs/submissions/smart_warehouse_ai_agent_decision_proposal_zh.pdf](docs/submissions/smart_warehouse_ai_agent_decision_proposal_zh.pdf) |
 | Deep Research full notes | [deep_research.md](deep_research.md) |
 | Proposal PPTX（正式 18 頁，可直接下載） | [presentations/Smart_Warehouse_AI_Agent_Proposal.pptx](presentations/Smart_Warehouse_AI_Agent_Proposal.pptx) |
 | Proposal PDF（渲染驗證與預覽） | [presentations/Smart_Warehouse_AI_Agent_Proposal.pdf](presentations/Smart_Warehouse_AI_Agent_Proposal.pdf) |
